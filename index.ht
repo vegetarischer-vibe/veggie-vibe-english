@@ -1,6 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta name="p:domain_verify" content="6d491d97209dbbb5e423c0b9a2a7b0e4"/>
+<head><meta name="p:domain_verify" content="6d491d97209dbbb5e423c0b9a2a7b0e4"/><script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MV87B2FR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Veggie Vibe – Everyday Vegetarian Recipes</title>
