@@ -1,11 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MV87B2FR"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
+<head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Veggie Vibe – Everyday Vegetarian Recipes</title>
@@ -253,70 +248,6 @@ nav a:hover {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
   gap: 20px;
-}
-
-.cookbook-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
-}
-
-.cookbook-card {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.cookbook-card > a:first-child {
-  display: block;
-  border-radius: 14px;
-  overflow: hidden;
-  background: var(--white);
-  box-shadow: 0 4px 16px rgba(38, 58, 41, 0.08);
-  transition: transform 0.2s, box-shadow 0.2s;
-}
-
-.cookbook-card > a:first-child:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 10px 24px rgba(38, 58, 41, 0.12);
-}
-
-.cookbook-card img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-.cookbook-etsy-btn,
-.recipes-etsy-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  align-self: center;
-  padding: 10px 20px;
-  border: 1px solid var(--green);
-  border-radius: 25px;
-  background: var(--green-light);
-  color: var(--dark);
-  font-family: inherit;
-  font-size: 14px;
-  font-weight: 700;
-  line-height: 1.4;
-  text-decoration: none;
-  transition: background 0.15s, color 0.15s, transform 0.15s;
-}
-
-.cookbook-etsy-btn:hover,
-.recipes-etsy-btn:hover {
-  background: var(--green);
-  color: var(--white);
-  transform: translateY(-2px);
-}
-
-.recipes-etsy-btn {
-  display: flex;
-  width: fit-content;
-  margin: 0 auto 24px;
 }
 
 .video-card {
@@ -1125,9 +1056,6 @@ footer a:hover, footer button.link-btn:hover {
   .detail-grid {
     grid-template-columns: 1fr;
   }
-  .cookbook-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
 }
 
 @media (max-width: 600px) {
@@ -1149,14 +1077,11 @@ footer a:hover, footer button.link-btn:hover {
 }
 
 @media (max-width: 420px) {
-  .cookbook-grid {
-    grid-template-columns: 1fr;
-  }
 }
 
 /* Print Layout for Recipes */
 @media print {
-  header, .hero, #digital-cookbooks, #videos, #recipes, #about, footer, .detail-top, .portions-btn, .star-rating, .youtube-box, .toast {
+  header, .hero, #popular, #videos, #recipes, #about, footer, .detail-top, .portions-btn, .star-rating, .youtube-box, .toast {
     display: none !important;
   }
   body {
@@ -1183,7 +1108,7 @@ footer a:hover, footer button.link-btn:hover {
   <a href="#home" class="logo" onclick="navigateSection('home')">🌿 Veggie Vibe</a>
   <nav aria-label="Main navigation">
     <a href="#home" onclick="navigateSection('home')">Home</a>
-    <a href="#digital-cookbooks" onclick="navigateSection('digital-cookbooks')">Digital Cookbooks</a>
+    <a href="#popular" onclick="navigateSection('popular')">Popular</a>
     <a href="#videos" onclick="navigateSection('videos')">Videos</a>
     <a href="#recipes" onclick="navigateSection('recipes')">All Recipes</a>
     <a href="#about" onclick="navigateSection('about')">About</a>
@@ -1200,47 +1125,11 @@ footer a:hover, footer button.link-btn:hover {
   </div>
 </section>
 
-<!-- DIGITAL COOKBOOKS SECTION -->
-<section class="section" id="digital-cookbooks">
-  <h2>Digital Cookbooks</h2>
-  <div class="cookbook-grid">
-    <article class="cookbook-card">
-      <a href="https://creatorglowstudio.etsy.com" target="_blank" rel="noopener" aria-label="View 10 New Festive Vegetarian Recipes on Etsy">
-        <img src="images/10 New Festive Vegetarian Recipes  Veggie Vibe.png" alt="10 New Festive Vegetarian Recipes cookbook cover" loading="lazy">
-      </a>
-      <a class="cookbook-etsy-btn" href="https://creatorglowstudio.etsy.com" target="_blank" rel="noopener">View on Etsy</a>
-    </article>
-    <article class="cookbook-card">
-      <a href="https://creatorglowstudio.etsy.com" target="_blank" rel="noopener" aria-label="View 30 New Festive Vegetarian Recipes on Etsy">
-        <img src="images/30 New Festive.png" alt="30 New Festive Vegetarian Recipes cookbook cover" loading="lazy">
-      </a>
-      <a class="cookbook-etsy-btn" href="https://creatorglowstudio.etsy.com" target="_blank" rel="noopener">View on Etsy</a>
-    </article>
-    <article class="cookbook-card">
-      <a href="https://creatorglowstudio.etsy.com" target="_blank" rel="noopener" aria-label="View 50 New Festive Vegetarian Recipes on Etsy">
-        <img src="images/50 New Festive.png" alt="50 New Festive Vegetarian Recipes cookbook cover" loading="lazy">
-      </a>
-      <a class="cookbook-etsy-btn" href="https://creatorglowstudio.etsy.com" target="_blank" rel="noopener">View on Etsy</a>
-    </article>
-    <article class="cookbook-card">
-      <a href="https://creatorglowstudio.etsy.com" target="_blank" rel="noopener" aria-label="View The Everyday Vegan Bakebook on Etsy">
-        <img src="images/The_Everyday_Vegan_Bakebook_Fina 2.png" alt="The Everyday Vegan Bakebook cover" loading="lazy">
-      </a>
-      <a class="cookbook-etsy-btn" href="https://creatorglowstudio.etsy.com" target="_blank" rel="noopener">View on Etsy</a>
-    </article>
-    <article class="cookbook-card">
-      <a href="https://creatorglowstudio.etsy.com" target="_blank" rel="noopener" aria-label="View The Festive Vegan Dessert Book on Etsy">
-        <img src="images/The_Festive_Vegan_Dessert_Book 55.png" alt="The Festive Vegan Dessert Book cover" loading="lazy">
-      </a>
-      <a class="cookbook-etsy-btn" href="https://creatorglowstudio.etsy.com" target="_blank" rel="noopener">View on Etsy</a>
-    </article>
-    <article class="cookbook-card">
-      <a href="https://creatorglowstudio.etsy.com" target="_blank" rel="noopener" aria-label="View The Festive Vegan Salad Book on Etsy">
-        <img src="images/The_Festive_Vegan_Salad_Book 44.png" alt="The Festive Vegan Salad Book cover" loading="lazy">
-      </a>
-      <a class="cookbook-etsy-btn" href="https://creatorglowstudio.etsy.com" target="_blank" rel="noopener">View on Etsy</a>
-    </article>
-  </div>
+<!-- POPULAR RECIPES -->
+<section class="section" id="popular">
+  <h2>Popular Recipes</h2>
+  <p class="intro">Quick favorites and everyday crowd-pleasers for every day of the week.</p>
+  <div class="recipes" id="popularList"></div>
 </section>
 
 <!-- VIDEO RECIPES SECTION (Connected to YouTube) -->
@@ -1260,7 +1149,6 @@ footer a:hover, footer button.link-btn:hover {
 <!-- ALL RECIPES CATALOG -->
 <section class="section" id="recipes">
   <h2>All Recipes</h2>
-  <a class="recipes-etsy-btn" href="https://creatorglowstudio.etsy.com" target="_blank" rel="noopener">Visit Our Etsy Shop</a>
   <p class="intro">Simple and delicious ideas for every day — search by dish name, tag, or ingredient.</p>
 
   <div class="controls">
@@ -3791,24 +3679,28 @@ function renderVideoShowcase() {
     "afterbegin",
     `
       <article class="video-card">
-        <a href="https://www.youtube.com/watch?v=BIkrIunTo-A" target="_blank" rel="noopener" class="video-thumb" aria-label="Watch Building Websites with GitHub Copilot in Visual Studio Code on YouTube">
-          <img src="https://img.youtube.com/vi/BIkrIunTo-A/hqdefault.jpg" alt="Building Websites with GitHub Copilot in Visual Studio Code YouTube thumbnail" loading="lazy">
+        <a href="https://www.youtube.com/watch?v=BIkrIunTo-A" target="_blank" rel="noopener" class="video-thumb" aria-label="Watch Quick Creamy Pasta with Green Peas, Lemon &amp; Herbs on YouTube">
+          <img src="https://img.youtube.com/vi/BIkrIunTo-A/hqdefault.jpg" alt="Quick Creamy Pasta with Green Peas, Lemon &amp; Herbs YouTube thumbnail" loading="lazy">
           <div class="play-badge"><span class="play-circle">▶</span></div>
         </a>
         <div class="video-body">
-          <h3>Building Websites with GitHub Copilot in Visual Studio Code</h3>
+          <div class="meta" style="margin-bottom:4px;">⏱ 12 min · Video</div>
+          <h3>Quick Creamy Pasta with Green Peas, Lemon &amp; Herbs</h3>
+          <p>Creamy pasta with green peas, lemon and fresh herbs, ready in just 12 minutes.</p>
           <div class="video-links">
             <a href="https://www.youtube.com/watch?v=BIkrIunTo-A" target="_blank" rel="noopener">Watch on YouTube ↗</a>
           </div>
         </div>
       </article>
       <article class="video-card">
-        <a href="https://www.youtube.com/watch?v=GQ-qrnHvWlY" target="_blank" rel="noopener" class="video-thumb" aria-label="Watch Getting Started with GitHub Copilot – Visual Studio Code on YouTube">
-          <img src="https://img.youtube.com/vi/GQ-qrnHvWlY/hqdefault.jpg" alt="Getting Started with GitHub Copilot – Visual Studio Code YouTube thumbnail" loading="lazy">
+        <a href="https://www.youtube.com/watch?v=GQ-qrnHvWlY" target="_blank" rel="noopener" class="video-thumb" aria-label="Watch The French LOVE This Dish! Easy One-Pan Dinner: Crispy Mini Potato Dumplings with Mushrooms &amp; Walnuts on YouTube">
+          <img src="https://img.youtube.com/vi/GQ-qrnHvWlY/hqdefault.jpg" alt="The French LOVE This Dish! Easy One-Pan Dinner: Crispy Mini Potato Dumplings with Mushrooms &amp; Walnuts YouTube thumbnail" loading="lazy">
           <div class="play-badge"><span class="play-circle">▶</span></div>
         </a>
         <div class="video-body">
-          <h3>Getting Started with GitHub Copilot – Visual Studio Code</h3>
+          <div class="meta" style="margin-bottom:4px;">Video</div>
+          <h3>The French LOVE This Dish! Easy One-Pan Dinner: Crispy Mini Potato Dumplings with Mushrooms &amp; Walnuts</h3>
+          <p>Crispy mini potato dumplings with mushrooms and walnuts, all in one pan.</p>
           <div class="video-links">
             <a href="https://www.youtube.com/watch?v=GQ-qrnHvWlY" target="_blank" rel="noopener">Watch on YouTube ↗</a>
           </div>
@@ -4087,7 +3979,7 @@ function showRecipeView(recipe) {
   renderDetailContent(recipe);
   syncDetailButtons();
 
-  document.getElementById("digital-cookbooks").style.display = "none";
+  document.getElementById("popular").style.display = "none";
   document.getElementById("videos").style.display = "none";
   document.getElementById("recipes").style.display = "none";
   document.getElementById("about").style.display = "none";
@@ -4116,7 +4008,7 @@ function closeRecipe(updateUrl = true) {
 
   currentRecipeId = null;
   document.getElementById("detail").style.display = "none";
-  document.getElementById("digital-cookbooks").style.display = "block";
+  document.getElementById("popular").style.display = "block";
   document.getElementById("videos").style.display = "block";
   document.getElementById("recipes").style.display = "block";
   document.getElementById("about").style.display = "block";
