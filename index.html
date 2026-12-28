@@ -1246,6 +1246,208 @@ footer a:hover, footer button.link-btn:hover {
 // Note: Measurements are adapted to US culinary standards (cups, tbsp, tsp, oz, lb).
 // Recipes #51-#55 are featured in the "Our Recipe Videos" section — replace youtubeUrl and image URLs with your own anytime.
 const recipes = [
+  // ================= NEW RECIPES (66-71) =================
+  {
+    id: 66,
+    title: "Crispy Cauliflower Tacos with Lime Crema",
+    category: "Main Dishes",
+    minutes: 30,
+    portions: 4,
+    difficulty: "Easy",
+    popular: true,
+    tags: ["Tacos", "Mexican", "Under 30 Min"],
+    youtubeUrl: "",
+    image: "images/crispy-cauliflower-tacos.jpg",
+    description: "Golden, spice-roasted cauliflower tucked into warm corn tortillas with crunchy purple cabbage, juicy tomato, and a cool, tangy lime crema. A fresh and satisfying taco night favorite that nobody misses the meat in.",
+    ingredients: [
+      { amount: 1, unit: "", name: "medium head of cauliflower, cut into small florets" },
+      { amount: 2, unit: "tbsp", name: "olive oil" },
+      { amount: 2, unit: "tsp", name: "smoked paprika" },
+      { amount: 1, unit: "tsp", name: "ground cumin" },
+      { amount: 0.5, unit: "tsp", name: "garlic powder" },
+      { amount: 8, unit: "", name: "small corn tortillas" },
+      { amount: 2, unit: "cups", name: "finely shredded purple cabbage" },
+      { amount: 1, unit: "cup", name: "diced tomatoes" },
+      { amount: 0.5, unit: "cup", name: "sour cream or Greek yogurt" },
+      { amount: 1, unit: "", name: "lime, zested and juiced" },
+      { amount: null, unit: "", name: "Fresh cilantro, salt, and black pepper" }
+    ],
+    steps: [
+      "Preheat the oven to 425°F (220°C) and line a large baking sheet with parchment paper.",
+      "Toss the cauliflower florets with olive oil, smoked paprika, cumin, garlic powder, salt, and black pepper until evenly coated.",
+      "Spread in a single layer and roast for 20–25 minutes, turning once, until golden at the edges and tender inside.",
+      "Meanwhile, stir the sour cream with the lime zest, lime juice, and a pinch of salt to make the lime crema.",
+      "Warm the corn tortillas in a dry skillet for about 30 seconds per side until soft and pliable.",
+      "Fill each tortilla with shredded cabbage, roasted cauliflower, and diced tomato.",
+      "Drizzle generously with lime crema, scatter with fresh cilantro, and serve with extra lime wedges."
+    ]
+  },
+  {
+    id: 67,
+    title: "Peanut Noodle Stir-Fry with Crunchy Vegetables",
+    category: "Main Dishes",
+    minutes: 20,
+    portions: 2,
+    difficulty: "Easy",
+    tags: ["Noodles", "Asian", "Under 30 Min"],
+    youtubeUrl: "",
+    image: "images/peanut-noodle-stir-fry.jpg",
+    description: "Silky noodles tossed in a creamy, savory peanut sauce with crunchy carrots, bell pepper, cucumber, and edamame. Faster than takeout and full of fresh, nutty flavor in every bite.",
+    ingredients: [
+      { amount: 8, unit: "oz", name: "rice noodles or spaghetti" },
+      { amount: 0.33, unit: "cup", name: "creamy peanut butter" },
+      { amount: 3, unit: "tbsp", name: "soy sauce" },
+      { amount: 1, unit: "tbsp", name: "honey or maple syrup" },
+      { amount: 1, unit: "tbsp", name: "rice vinegar or lime juice" },
+      { amount: 1, unit: "tsp", name: "sesame oil" },
+      { amount: 2, unit: "", name: "carrots, cut into thin matchsticks" },
+      { amount: 1, unit: "", name: "red bell pepper, thinly sliced" },
+      { amount: 1, unit: "cup", name: "shelled edamame" },
+      { amount: 0.5, unit: "", name: "cucumber, cut into ribbons or matchsticks" },
+      { amount: null, unit: "", name: "Crushed peanuts, cilantro, and chili flakes for serving" }
+    ],
+    steps: [
+      "Cook the noodles according to the package directions, then drain and rinse briefly under warm water.",
+      "Whisk the peanut butter, soy sauce, honey, rice vinegar, and sesame oil with 3–4 tablespoons of warm water until smooth and pourable.",
+      "Heat a large skillet or wok over medium-high heat and stir-fry the carrots and bell pepper for 3–4 minutes until just tender but still crunchy.",
+      "Add the edamame and cook for 1 more minute to heat through.",
+      "Add the drained noodles and peanut sauce to the pan and toss for 1–2 minutes until every strand is glossy and coated.",
+      "Take off the heat, fold in the cucumber, and serve topped with crushed peanuts, fresh cilantro, and chili flakes."
+    ]
+  },
+  {
+    id: 68,
+    title: "Falafel Pita Wraps with Garlic Yogurt Sauce",
+    category: "Main Dishes",
+    minutes: 30,
+    portions: 4,
+    difficulty: "Medium",
+    tags: ["Falafel", "Middle Eastern", "Wraps"],
+    youtubeUrl: "",
+    image: "images/falafel-pita-wraps.jpg",
+    description: "Crisp, herby homemade falafel tucked into warm pita with fresh tomato, cucumber, lettuce, and a garlicky yogurt sauce. A colorful, filling wrap that tastes like your favorite falafel stand.",
+    ingredients: [
+      { amount: 2, unit: "cans (15 oz each)", name: "chickpeas, drained and rinsed" },
+      { amount: 0.5, unit: "", name: "small onion, roughly chopped" },
+      { amount: 3, unit: "", name: "garlic cloves" },
+      { amount: 1, unit: "cup", name: "fresh parsley leaves" },
+      { amount: 2, unit: "tsp", name: "ground cumin" },
+      { amount: 1, unit: "tsp", name: "ground coriander" },
+      { amount: 4, unit: "tbsp", name: "all-purpose flour" },
+      { amount: 4, unit: "", name: "pita breads" },
+      { amount: 1, unit: "cup", name: "plain Greek yogurt" },
+      { amount: 2, unit: "cups", name: "chopped tomato, cucumber, and shredded lettuce" },
+      { amount: null, unit: "", name: "Olive oil for frying, lemon juice, salt, and black pepper" }
+    ],
+    steps: [
+      "Pulse the chickpeas, onion, garlic, parsley, cumin, coriander, salt, and black pepper in a food processor until coarsely ground but not a smooth paste.",
+      "Stir in the flour, then chill the mixture for 10 minutes so the falafel hold together better.",
+      "Stir the Greek yogurt with a squeeze of lemon juice, a pinch of salt, and one small grated garlic clove if you like it extra garlicky.",
+      "Shape the chickpea mixture into 12 small balls or patties with slightly damp hands.",
+      "Fry in a generous layer of olive oil over medium heat for 3–4 minutes per side until deep golden and crisp, then drain on paper towels.",
+      "Warm the pita breads, open them up, and spread the inside with garlic yogurt sauce.",
+      "Fill with falafel, tomato, cucumber, and lettuce, drizzle with more sauce, and serve right away."
+    ]
+  },
+  {
+    id: 69,
+    title: "Breakfast Burritos with Black Beans, Eggs & Avocado",
+    category: "Breakfast",
+    minutes: 25,
+    portions: 2,
+    difficulty: "Easy",
+    tags: ["Breakfast", "Burritos", "High Protein"],
+    youtubeUrl: "",
+    image: "images/breakfast-burritos-black-beans.jpg",
+    description: "Fluffy scrambled eggs, seasoned black beans, creamy avocado, and melted cheese rolled into a golden toasted tortilla. A hearty, protein-packed breakfast that keeps you full all morning.",
+    ingredients: [
+      { amount: 4, unit: "", name: "large eggs" },
+      { amount: 1, unit: "cup", name: "canned black beans, drained and rinsed" },
+      { amount: 1, unit: "", name: "ripe avocado, diced" },
+      { amount: 2, unit: "", name: "large flour tortillas" },
+      { amount: 0.5, unit: "cup", name: "shredded cheddar or Monterey Jack cheese" },
+      { amount: 1, unit: "", name: "small tomato, diced" },
+      { amount: 2, unit: "", name: "green onions, sliced" },
+      { amount: 1, unit: "tsp", name: "ground cumin" },
+      { amount: 0.5, unit: "tsp", name: "smoked paprika" },
+      { amount: 1, unit: "tbsp", name: "butter or olive oil" },
+      { amount: null, unit: "", name: "Fresh cilantro, salsa, salt, and black pepper" }
+    ],
+    steps: [
+      "Warm the black beans in a small pan with the cumin, smoked paprika, and a pinch of salt for 3–4 minutes, lightly mashing a few beans with a fork.",
+      "Whisk the eggs with salt and black pepper, then scramble them gently in butter over medium-low heat until just set and still fluffy.",
+      "Warm the flour tortillas in a dry skillet for about 20 seconds per side so they fold without cracking.",
+      "Layer the center of each tortilla with black beans, scrambled eggs, cheese, tomato, green onions, and avocado.",
+      "Fold in the sides, roll up tightly, and toast seam-side down in the skillet for 1–2 minutes per side until golden and the cheese melts.",
+      "Cut in half, scatter with fresh cilantro, and serve with salsa on the side."
+    ]
+  },
+  {
+    id: 70,
+    title: "Watermelon, Feta & Mint Salad",
+    category: "Salads",
+    minutes: 15,
+    portions: 4,
+    difficulty: "Easy",
+    tags: ["Summer", "Fresh", "No Cook"],
+    youtubeUrl: "",
+    image: "images/watermelon-feta-mint-salad.jpg",
+    description: "Sweet, juicy watermelon with salty feta, cool cucumber, red onion, and fresh mint under a light lime and olive oil dressing. The most refreshing salad of the summer, ready in minutes.",
+    ingredients: [
+      { amount: 6, unit: "cups", name: "seedless watermelon, cut into bite-size cubes" },
+      { amount: 5, unit: "oz", name: "feta cheese, crumbled" },
+      { amount: 1, unit: "", name: "small cucumber, cut into half-moons" },
+      { amount: 0.5, unit: "", name: "small red onion, very thinly sliced" },
+      { amount: 0.5, unit: "cup", name: "fresh mint leaves, torn" },
+      { amount: 2, unit: "tbsp", name: "extra-virgin olive oil" },
+      { amount: 1, unit: "tbsp", name: "lime juice" },
+      { amount: 1, unit: "tsp", name: "honey (optional)" },
+      { amount: null, unit: "", name: "Flaky salt and freshly ground black pepper" }
+    ],
+    steps: [
+      "Place the watermelon cubes and cucumber in a large, wide serving bowl.",
+      "Soak the red onion slices in cold water for 5 minutes to soften their bite, then drain well.",
+      "Whisk the olive oil, lime juice, and honey with a pinch of salt to make the dressing.",
+      "Scatter the red onion and crumbled feta over the watermelon and cucumber.",
+      "Drizzle with the dressing and toss very gently so the watermelon stays in nice cubes.",
+      "Finish with torn mint leaves, flaky salt, and black pepper, and serve immediately while cold and crisp."
+    ]
+  },
+  {
+    id: 71,
+    title: "Classic Carrot Cake with Cream Cheese Frosting",
+    category: "Desserts & Baking",
+    minutes: 60,
+    portions: 8,
+    difficulty: "Medium",
+    tags: ["Cake", "Baking", "Classic"],
+    youtubeUrl: "",
+    image: "images/classic-carrot-cake.jpg",
+    description: "Moist, warmly spiced carrot cake layered with tangy cream cheese frosting and crunchy walnuts. A timeless homemade cake for birthdays, holidays, and cozy coffee afternoons.",
+    ingredients: [
+      { amount: 2, unit: "cups", name: "all-purpose flour" },
+      { amount: 2, unit: "tsp", name: "baking soda" },
+      { amount: 2, unit: "tsp", name: "ground cinnamon" },
+      { amount: 1.5, unit: "cups", name: "granulated sugar" },
+      { amount: 1, unit: "cup", name: "neutral vegetable oil" },
+      { amount: 4, unit: "", name: "large eggs, at room temperature" },
+      { amount: 3, unit: "cups", name: "finely grated carrots" },
+      { amount: 1, unit: "cup", name: "chopped walnuts, plus extra for decorating" },
+      { amount: 8, unit: "oz", name: "cream cheese, softened" },
+      { amount: 0.5, unit: "cup", name: "unsalted butter, softened" },
+      { amount: 2, unit: "cups", name: "powdered sugar" },
+      { amount: 1, unit: "tsp", name: "vanilla extract" }
+    ],
+    steps: [
+      "Preheat the oven to 350°F (175°C) and grease and line two 8-inch round cake pans.",
+      "Whisk the flour, baking soda, cinnamon, and a pinch of salt together in a large bowl.",
+      "In a second bowl, whisk the sugar, oil, and eggs until smooth, then fold in the grated carrots and walnuts.",
+      "Add the dry ingredients to the wet and stir just until no flour streaks remain.",
+      "Divide the batter between the pans and bake for 30–35 minutes, until a toothpick inserted in the center comes out clean. Cool completely.",
+      "Beat the cream cheese and butter until fluffy, then beat in the powdered sugar and vanilla until smooth.",
+      "Layer and frost the cooled cakes, decorate with extra walnuts and a dusting of cinnamon, and chill for 30 minutes before slicing."
+    ]
+  },
   // ================= MAIN DISHES (14) =================
   {
     id: 1,
