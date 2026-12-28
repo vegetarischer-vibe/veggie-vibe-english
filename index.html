@@ -1246,6 +1246,211 @@ footer a:hover, footer button.link-btn:hover {
 // Note: Measurements are adapted to US culinary standards (cups, tbsp, tsp, oz, lb).
 // Recipes #51-#55 are featured in the "Our Recipe Videos" section — replace youtubeUrl and image URLs with your own anytime.
 const recipes = [
+  // ================= NEW RECIPES (72-77) =================
+  {
+    id: 72,
+    title: "Stuffed Bell Peppers with Rice, Black Beans & Cheese",
+    category: "Main Dishes",
+    minutes: 45,
+    portions: 4,
+    difficulty: "Easy",
+    popular: true,
+    tags: ["Baked", "Mexican-Inspired", "Family Dinner"],
+    youtubeUrl: "",
+    image: "images/stuffed-bell-peppers-rice-beans.jpg",
+    description: "Sweet bell peppers filled with seasoned rice, black beans, corn, and tomatoes, then baked under a blanket of melted cheese. A colorful, hearty family dinner that is simple to make and easy to love.",
+    ingredients: [
+      { amount: 4, unit: "", name: "large bell peppers, mixed colors, halved and seeded" },
+      { amount: 1.5, unit: "cups", name: "cooked rice" },
+      { amount: 1, unit: "can (15 oz)", name: "black beans, drained and rinsed" },
+      { amount: 1, unit: "cup", name: "corn kernels, fresh or frozen" },
+      { amount: 1, unit: "cup", name: "diced tomatoes, drained" },
+      { amount: 1, unit: "", name: "small onion, finely diced" },
+      { amount: 2, unit: "", name: "garlic cloves, minced" },
+      { amount: 2, unit: "tsp", name: "ground cumin" },
+      { amount: 1, unit: "tsp", name: "smoked paprika" },
+      { amount: 1.5, unit: "cups", name: "shredded cheddar or Monterey Jack cheese" },
+      { amount: 2, unit: "tbsp", name: "olive oil" },
+      { amount: null, unit: "", name: "Fresh cilantro, salt, and black pepper" }
+    ],
+    steps: [
+      "Preheat the oven to 375°F (190°C) and lightly oil a large baking dish.",
+      "Heat the olive oil in a skillet and cook the onion for 4–5 minutes until soft. Add the garlic, cumin, and smoked paprika and cook for 1 minute more.",
+      "Stir in the cooked rice, black beans, corn, and diced tomatoes. Season with salt and black pepper and warm through for 2–3 minutes.",
+      "Arrange the pepper halves cut-side up in the baking dish and fill each one generously with the rice mixture.",
+      "Cover the dish with foil and bake for 25 minutes, until the peppers are nearly tender.",
+      "Remove the foil, sprinkle the cheese over the peppers, and bake uncovered for 10 more minutes until melted and golden at the edges.",
+      "Rest for 5 minutes, scatter with fresh cilantro, and serve warm."
+    ]
+  },
+  {
+    id: 73,
+    title: "Thai Green Curry with Tofu & Vegetables",
+    category: "Main Dishes",
+    minutes: 30,
+    portions: 3,
+    difficulty: "Easy",
+    tags: ["Thai", "Curry", "Under 30 Min"],
+    youtubeUrl: "",
+    image: "images/thai-green-curry-tofu.jpg",
+    description: "A fragrant, creamy green curry with golden tofu, crisp vegetables, and fresh Thai basil in a coconut broth. Serve it over jasmine rice for a comforting weeknight dinner with a gentle kick.",
+    ingredients: [
+      { amount: 14, unit: "oz", name: "firm tofu, pressed and cut into cubes" },
+      { amount: 3, unit: "tbsp", name: "Thai green curry paste" },
+      { amount: 1, unit: "can (13.5 oz)", name: "coconut milk" },
+      { amount: 1, unit: "", name: "red bell pepper, sliced" },
+      { amount: 2, unit: "cups", name: "broccoli florets" },
+      { amount: 1, unit: "", name: "small zucchini, cut into half-moons" },
+      { amount: 1, unit: "tbsp", name: "soy sauce" },
+      { amount: 2, unit: "tsp", name: "brown sugar or maple syrup" },
+      { amount: 1, unit: "", name: "lime, juiced" },
+      { amount: 2, unit: "tbsp", name: "neutral oil" },
+      { amount: 1, unit: "cup", name: "fresh Thai basil leaves (or regular basil)" },
+      { amount: null, unit: "", name: "Cooked jasmine rice, for serving" }
+    ],
+    steps: [
+      "Heat 1 tablespoon of oil in a large pan and fry the tofu cubes for 6–8 minutes, turning occasionally, until golden on most sides. Set aside.",
+      "Add the remaining oil to the pan and fry the green curry paste for 1 minute until fragrant.",
+      "Pour in the coconut milk, stirring to dissolve the paste, and bring to a gentle simmer.",
+      "Add the bell pepper, broccoli, and zucchini and simmer for 5–7 minutes until the vegetables are tender but still bright.",
+      "Return the tofu to the pan and stir in the soy sauce, brown sugar, and lime juice. Simmer for 2 more minutes.",
+      "Taste and adjust the balance of salty, sweet, and sour to your liking.",
+      "Fold in the basil leaves and serve immediately over jasmine rice."
+    ]
+  },
+  {
+    id: 74,
+    title: "Vegetarian French Onion Soup with Cheesy Toast",
+    category: "Soups",
+    minutes: 45,
+    portions: 4,
+    difficulty: "Medium",
+    tags: ["French", "Comfort Food", "Baked"],
+    youtubeUrl: "",
+    image: "images/french-onion-soup-cheesy-toast.jpg",
+    description: "Slowly caramelized onions simmered in a rich, savory broth, topped with crusty bread and bubbling melted Gruyère. All the cozy comfort of the French classic, made completely vegetarian.",
+    ingredients: [
+      { amount: 5, unit: "", name: "large yellow onions, thinly sliced" },
+      { amount: 3, unit: "tbsp", name: "butter" },
+      { amount: 1, unit: "tbsp", name: "olive oil" },
+      { amount: 2, unit: "", name: "garlic cloves, minced" },
+      { amount: 1, unit: "tsp", name: "sugar" },
+      { amount: 6, unit: "cups", name: "vegetable broth" },
+      { amount: 1, unit: "tbsp", name: "soy sauce" },
+      { amount: 1, unit: "tsp", name: "dried thyme" },
+      { amount: 1, unit: "", name: "bay leaf" },
+      { amount: 4, unit: "", name: "thick slices of baguette or crusty bread" },
+      { amount: 1.5, unit: "cups", name: "shredded Gruyère cheese" },
+      { amount: null, unit: "", name: "Salt and black pepper" }
+    ],
+    steps: [
+      "Melt the butter with the olive oil in a large pot over medium heat. Add the onions and a pinch of salt.",
+      "Cook the onions slowly for 25–30 minutes, stirring often, until deeply golden and caramelized. Add the sugar halfway through to help them brown.",
+      "Stir in the garlic and thyme and cook for 1 minute.",
+      "Pour in the vegetable broth and soy sauce, add the bay leaf, and simmer gently for 15 minutes. Season with salt and black pepper.",
+      "Meanwhile, toast the bread slices until crisp on both sides.",
+      "Ladle the soup into oven-safe bowls, float a toast on top of each, and cover generously with Gruyère.",
+      "Broil for 2–3 minutes until the cheese is melted, bubbling, and golden. Serve carefully, it is very hot."
+    ]
+  },
+  {
+    id: 75,
+    title: "Smashed Cucumber Salad with Sesame & Chili",
+    category: "Salads",
+    minutes: 15,
+    portions: 2,
+    difficulty: "Easy",
+    tags: ["Asian-Inspired", "Under 15 Min", "No-Cook"],
+    youtubeUrl: "",
+    image: "images/smashed-cucumber-salad-sesame.jpg",
+    description: "Crunchy smashed cucumbers tossed in a garlicky sesame dressing with a little chili heat. A refreshing, punchy side dish that comes together in minutes and pairs with almost everything.",
+    ingredients: [
+      { amount: 2, unit: "", name: "English cucumbers" },
+      { amount: 1, unit: "tsp", name: "salt" },
+      { amount: 2, unit: "tbsp", name: "rice vinegar" },
+      { amount: 1, unit: "tbsp", name: "soy sauce" },
+      { amount: 2, unit: "tsp", name: "sesame oil" },
+      { amount: 1, unit: "tsp", name: "sugar" },
+      { amount: 1, unit: "", name: "garlic clove, finely grated" },
+      { amount: 1, unit: "tsp", name: "chili flakes or chili crisp" },
+      { amount: 1, unit: "tbsp", name: "toasted sesame seeds" },
+      { amount: 2, unit: "", name: "green onions, thinly sliced" }
+    ],
+    steps: [
+      "Trim the cucumber ends, then smash each cucumber gently with the flat side of a large knife until it splits.",
+      "Tear or cut the smashed cucumbers into bite-size chunks and place them in a colander.",
+      "Toss with the salt and let drain for 10 minutes, then pat dry with a clean towel.",
+      "Whisk the rice vinegar, soy sauce, sesame oil, sugar, garlic, and chili flakes in a serving bowl.",
+      "Add the cucumbers and toss well so the rough edges soak up the dressing.",
+      "Sprinkle with sesame seeds and green onions and serve right away while still crunchy."
+    ]
+  },
+  {
+    id: 76,
+    title: "Lemon Ricotta Pancakes with Blueberries",
+    category: "Breakfast",
+    minutes: 25,
+    portions: 2,
+    difficulty: "Easy",
+    tags: ["Pancakes", "Brunch", "Kid-Friendly"],
+    youtubeUrl: "",
+    image: "images/lemon-ricotta-pancakes-blueberries.jpg",
+    description: "Fluffy, golden pancakes with creamy ricotta and bright lemon zest, topped with juicy blueberries. A light and elegant breakfast that feels like a slow weekend morning.",
+    ingredients: [
+      { amount: 1, unit: "cup", name: "all-purpose flour" },
+      { amount: 1.5, unit: "tsp", name: "baking powder" },
+      { amount: 2, unit: "tbsp", name: "sugar" },
+      { amount: 0.25, unit: "tsp", name: "salt" },
+      { amount: 0.75, unit: "cup", name: "ricotta cheese" },
+      { amount: 0.5, unit: "cup", name: "milk" },
+      { amount: 2, unit: "", name: "large eggs, separated" },
+      { amount: 1, unit: "", name: "lemon, zested and juiced" },
+      { amount: 1, unit: "tsp", name: "vanilla extract" },
+      { amount: 1, unit: "cup", name: "fresh blueberries, plus extra for serving" },
+      { amount: null, unit: "", name: "Butter for the pan, maple syrup for serving" }
+    ],
+    steps: [
+      "Whisk the flour, baking powder, sugar, and salt in a large bowl.",
+      "In a second bowl, whisk the ricotta, milk, egg yolks, lemon zest, lemon juice, and vanilla until smooth.",
+      "Fold the wet mixture into the dry ingredients until just combined; a few lumps are fine.",
+      "Beat the egg whites to soft peaks and gently fold them into the batter for extra fluffiness.",
+      "Fold in the blueberries.",
+      "Cook small ladles of batter in a buttered nonstick pan over medium-low heat for 2–3 minutes per side, until golden and puffed.",
+      "Serve warm with extra blueberries and a drizzle of maple syrup."
+    ]
+  },
+  {
+    id: 77,
+    title: "Classic Lemon Bars with Shortbread Crust",
+    category: "Desserts & Baking",
+    minutes: 50,
+    portions: 12,
+    difficulty: "Easy",
+    tags: ["Baking", "Citrus", "Crowd-Pleaser"],
+    youtubeUrl: "",
+    image: "images/classic-lemon-bars.jpg",
+    description: "Buttery shortbread crust topped with a bright, tangy lemon filling and a dusting of powdered sugar. Sweet, tart, and sunny, these bars are a timeless bake-sale favorite.",
+    ingredients: [
+      { amount: 1, unit: "cup", name: "unsalted butter, softened" },
+      { amount: 0.5, unit: "cup", name: "powdered sugar, plus extra for dusting" },
+      { amount: 2, unit: "cups", name: "all-purpose flour" },
+      { amount: 0.25, unit: "tsp", name: "salt" },
+      { amount: 4, unit: "", name: "large eggs" },
+      { amount: 1.5, unit: "cups", name: "granulated sugar" },
+      { amount: 0.75, unit: "cup", name: "fresh lemon juice (about 4 lemons)" },
+      { amount: 1, unit: "tbsp", name: "lemon zest" },
+      { amount: 0.25, unit: "cup", name: "all-purpose flour (for the filling)" }
+    ],
+    steps: [
+      "Preheat the oven to 350°F (175°C) and line a 9x13-inch baking pan with parchment paper.",
+      "Beat the butter and powdered sugar until creamy. Mix in 2 cups of flour and the salt until a soft dough forms.",
+      "Press the dough evenly into the pan and bake for 18–20 minutes until lightly golden at the edges.",
+      "Meanwhile, whisk the eggs, granulated sugar, lemon juice, lemon zest, and 1/4 cup of flour until smooth.",
+      "Pour the lemon filling over the warm crust and bake for 20–22 minutes, until the center is just set.",
+      "Cool completely in the pan, then chill for at least 1 hour for clean slices.",
+      "Dust with powdered sugar, cut into bars, and serve."
+    ]
+  },
   // ================= NEW RECIPES (66-71) =================
   {
     id: 66,
